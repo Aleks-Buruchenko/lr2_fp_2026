@@ -39,8 +39,6 @@ src/main/scala/
 F[(LibraryState, Writer[Log, Either[String, Receipt]])]
 ```
 
-Так состояние не теряется после выполнения операции.
-
 ## Алгебры
 
 В `Algebras.scala` описаны три интерфейса:
@@ -50,7 +48,3 @@ F[(LibraryState, Writer[Log, Either[String, Receipt]])]
 - `LibraryAlg[F]` — операции выдачи и возврата.
 
 В `Interpreters.scala` эти интерфейсы получают реализации. В `Main.scala` выбирается конкретный эффект:
-
-```scala
-LibraryApp.run[IO]().unsafeRun()
-```
